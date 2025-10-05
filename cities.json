@@ -1,0 +1,172 @@
+{
+  "cities": [
+    {
+      "id": "19f5",
+      "cityName": "Lantziego / Lanciego",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T17:32:18.263Z",
+      "plant": "poppy",
+      "position": {
+        "lat": 42.512601715736686,
+        "lng": -2.4829101562500004
+      }
+    },
+    {
+      "id": "2381",
+      "cityName": "Villamuriel de Cerrato",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T17:35:59.048Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 41.95949009892467,
+        "lng": -4.537353515625001
+      }
+    },
+    {
+      "id": "9560",
+      "cityName": "Castroverde",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T17:37:24.169Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 42.98053954751642,
+        "lng": -7.360839843750001
+      }
+    },
+    {
+      "id": "08df",
+      "cityName": "Baie-James",
+      "country": "Canada",
+      "emoji": "🇨🇦",
+      "date": "2025-10-05T17:37:54.699Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 51.17934297928929,
+        "lng": -79.45312500000001
+      }
+    },
+    {
+      "id": "cb6f",
+      "cityName": "Val-des-Monts",
+      "country": "Canada",
+      "emoji": "🇨🇦",
+      "date": "2025-10-05T17:47:38.223Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 45.55252525134013,
+        "lng": -75.67382812500001
+      }
+    },
+    {
+      "id": "28f2",
+      "cityName": "Lac-Chicobi",
+      "country": "Canada",
+      "emoji": "🇨🇦",
+      "date": "2025-10-05T17:56:08.938Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 48.777912755501845,
+        "lng": -78.53027343750001
+      }
+    },
+    {
+      "id": "3573",
+      "cityName": "Sainte-Radegonde",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-10-05T18:02:25.693Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 44.35527821160296,
+        "lng": 2.6147460937500004
+      }
+    },
+    {
+      "id": "623f",
+      "cityName": "Ustou",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2025-10-05T18:04:10.520Z",
+      "plant": "",
+      "position": {
+        "lat": 42.74701217318067,
+        "lng": 1.2524414062500002
+      }
+    },
+    {
+      "id": "cc32",
+      "cityName": "Tarazona",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T18:09:49.982Z",
+      "plant": "",
+      "position": {
+        "lat": 41.95131994679697,
+        "lng": -1.6479492187500002
+      }
+    },
+    {
+      "id": "30ca",
+      "cityName": "Buendia",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T18:25:31.309Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 40.36328834091583,
+        "lng": -2.79052734375
+      }
+    },
+    {
+      "id": "f4f6",
+      "cityName": "Olombrada",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T18:26:16.666Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 41.428404768908806,
+        "lng": -4.200066130489023
+      }
+    },
+    {
+      "id": "c43e",
+      "cityName": "Masueco",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T18:32:52.266Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 41.178653972331674,
+        "lng": -6.591796875000001
+      }
+    },
+    {
+      "id": "6b3c",
+      "cityName": "Viseu",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2025-10-05T18:48:32.074Z",
+      "plant": "Rose",
+      "position": {
+        "lat": 40.68063802521456,
+        "lng": -7.778320312500001
+      }
+    },
+    {
+      "id": "e688",
+      "cityName": "Morille",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-05T19:05:48.500Z",
+      "plant": "Poppy",
+      "position": {
+        "lat": 40.79717741518769,
+        "lng": -5.712890625000001
+      }
+    }
+  ]
+}
